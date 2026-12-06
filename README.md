@@ -7,7 +7,7 @@ A lightweight, 100% offline Android CPU throttling benchmark and real-time per-c
 
 ## Screenshots
 
-![CPU Test home screen](screenshots/home.jpg)
+![CPU Test home screen](screenshots/home.webp)
 
 ## Features
 
