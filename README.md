@@ -1,4 +1,4 @@
-# CPU Test (`com.srcputest`)
+# CPU Test - Simple CPU Throttling Test
 
 A lightweight, 100% offline Android CPU throttling benchmark and real-time per-core monitor built with Kotlin and Material 3 (Jetpack Compose).
 
