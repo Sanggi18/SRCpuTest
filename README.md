@@ -3,6 +3,12 @@
   <h1 align="center">CPU Test</h1>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Sanggi18/SRCpuTest/actions/workflows/android.yml">
+    <img src="https://github.com/Sanggi18/SRCpuTest/actions/workflows/android.yml/badge.svg">
+  </a>
+</p>
+
 A lightweight, 100% offline Android CPU throttling benchmark and real-time per-core monitor built with Kotlin and Material 3 (Jetpack Compose).
 
 ## Screenshots
@@ -35,6 +41,16 @@ Grab the latest APK from [Releases](https://github.com/Sanggi18/SRCpuTest/releas
 - Keep **SuperUser** OFF if CPU frequencies and temperatures already read normally without root, to avoid extra `su` overhead during benchmarks.
 - Run a test for at least **5 minutes** to get a full thermal throttling verdict.
 
+## Build
+
+Requires Android Studio, or JDK 21 + Android SDK 36 on the command line.
+
+```sh
+./gradlew assembleDebug
+```
+
+The debug APK lands in `build/outputs/apk/debug/`. Every push to `main` also builds it on GitHub Actions — download the APK from that run's Artifacts.
+
 ## License
 
-© 2026 SRCPUTest
+Licensed under the [GNU General Public License v3.0](LICENSE).
