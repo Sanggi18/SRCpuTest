@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CPU Test</string>
+    <string name="app_title_header">CPU TEST</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="start_test">Start Test</string>
+    <string name="stop_test">Stop Test</string>
+    <string name="test_time_label">Test Time</string>
+    <string name="performance_value">Performance: %1$s GIPS</string>
+    <string name="time_interval_label">time (interval %1$ds)</string>
+    <string name="max_gips">Max %1$s</string>
+    <string name="avg_gips">Avg %1$s</string>
+    <string name="min_gips">Min %1$s</string>
+    <string name="max_cpu_clock">Max CPU Clock</string>
+    <string name="temperature">Temperature</string>
+    <string name="offline">OFFLINE</string>
+    <string name="superuser">SuperUser</string>
+    <string name="superuser_subtitle">Root sysfs access for higher accuracy</string>
+    <string name="superuser_denied">SuperUser access denied or unavailable</string>
+    <string name="follow_system">Follow System</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="number_of_threads">Number of threads</string>
+    <string name="auto_end_test">Automatically end test</string>
+    <string name="threads_value">%1$d threads</string>
+    <string name="minutes_value">%1$d min</string>
+    <string name="cpu_monitor">CPU Monitor</string>
+    <string name="display_frequency">Display CPU frequency</string>
+    <string name="display_temperature">Display CPU temperature</string>
+    <string name="monitor_update_interval">Monitor update interval</string>
+    <string name="monitor_memory">Monitor memory</string>
+    <string name="entries_value">%1$d entries</string>
+    <string name="save">Save</string>
+    <string name="footer_copyright">© 2026 SRCPUTest</string>
+</resources>
