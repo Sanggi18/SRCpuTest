@@ -1,4 +1,7 @@
-# CPU Test - Simple CPU Throttling Test
+<p align="center">
+  <img src="logo.webp" height="128">
+  <h1 align="center">CPU Test</h1>
+</p>
 
 A lightweight, 100% offline Android CPU throttling benchmark and real-time per-core monitor built with Kotlin and Material 3 (Jetpack Compose).
 
