@@ -2,6 +2,10 @@
 
 A lightweight, 100% offline Android CPU throttling benchmark and real-time per-core monitor built with Kotlin and Material 3 (Jetpack Compose).
 
+## Screenshots
+
+![CPU Test home screen](screenshots/home.jpg)
+
 ## Features
 
 - **Multi-threaded CPU Throttling Test** — Measures sustained performance in GIPS with a real-time left-to-right graph, configurable thread count (`1–100`), and auto-stop timer (`5–480 min`).
